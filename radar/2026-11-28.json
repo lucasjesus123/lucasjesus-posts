@@ -1,0 +1,137 @@
+{
+  "gerado_em": "2026-11-28T17:12:47+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
+      "data": "2026-11-26T16:00:00+00:00",
+      "resumo": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
+      "nota": 7.95
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "data": "2026-11-28T14:00:00+00:00",
+      "resumo": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "nota": 7.87
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
+      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
+      "data": "2026-11-25T19:44:24+00:00",
+      "resumo": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "nota": 7.11
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "O que é MCP? Saiba para que serve o padrão de inteligência artificial",
+      "link": "https://tecnoblog.net/responde/o-que-e-mcp-saiba-para-que-serve-o-padrao-de-inteligencia-artificial/",
+      "data": "2026-11-27T20:39:16+00:00",
+      "resumo": "O protocolo MCP ajuda a automatizar tarefas em programações financeiras, gestão de nuvem e produtividade em tempo real O que é MCP? Saiba para que serve o padrão de inteligência artificial",
+      "nota": 6.14
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
+      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "data": "2026-11-25T20:03:27+00:00",
+      "resumo": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
+      "nota": 6.12
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "data": "2026-11-27T14:00:00+00:00",
+      "resumo": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "nota": 5.87
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+      "data": "2026-11-26T09:54:40+00:00",
+      "resumo": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
+      "nota": 5.7
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+      "link": "https://huggingface.co/blog/training-swarms",
+      "data": "2026-11-26T00:00:00+00:00",
+      "resumo": "",
+      "nota": 5.28
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
+      "link": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
+      "data": "2026-11-25T21:51:26+00:00",
+      "resumo": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
+      "nota": 5.19
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "data": "2026-11-26T20:03:54+00:00",
+      "resumo": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "nota": 5.12
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT quer assumir ligações e outras funções básicas no Android",
+      "link": "https://tecnoblog.net/noticias/chatgpt-quer-assumir-ligacoes-e-outras-funcoes-basicas-no-android/",
+      "data": "2026-11-27T19:36:27+00:00",
+      "resumo": "Código do app indica testes para fazer chamadas, ler e enviar SMS, controlar mídia e interpretar o que aparece na tela do celular. ChatGPT quer assumir ligações e outras funções básicas no Android",
+      "nota": 5.1
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Where scientists draw the line on AI agents",
+      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
+      "data": "2026-11-25T18:52:55+00:00",
+      "resumo": "",
+      "nota": 5.07
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Galaxy Watch 8 tem oferta agressiva e cai para menos de R$ 1 mil na Black Week",
+      "link": "https://tecnoblog.net/achados/galaxy-watch-8-tem-oferta-agressiva-e-cai-para-menos-de-r-1-mil-na-black-week/",
+      "data": "2026-11-26T20:37:51+00:00",
+      "resumo": "Galaxy Watch 8 de 44 mm com tela AMOLED e Google Gemini recebe excelente desconto com cupom e pagamento via Pix na Amazon Galaxy Watch 8 tem oferta agressiva e cai para menos de R$ 1 mil na Black Week",
+      "nota": 4.14
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Want to buy your kid an AI toy this Christmas? Not in New York",
+      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
+      "data": "2026-11-25T18:11:46+00:00",
+      "resumo": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
+      "nota": 4.04
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space",
+      "link": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "data": "2026-11-25T17:44:51+00:00",
+      "resumo": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]",
+      "nota": 4.02
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "data": "2026-11-25T17:35:58+00:00",
+      "resumo": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
+      "nota": 4.02
+    }
+  ]
+}
