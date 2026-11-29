@@ -1,0 +1,72 @@
+{
+  "gerado_em": "2026-11-29T17:12:33+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "data": "2026-11-28T20:45:00+00:00",
+      "resumo": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "nota": 8.15
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "data": "2026-11-28T17:46:47+00:00",
+      "resumo": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "nota": 7.02
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "data": "2026-11-28T14:00:00+00:00",
+      "resumo": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "nota": 6.87
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "O que é MCP? Saiba para que serve o padrão de inteligência artificial",
+      "link": "https://tecnoblog.net/responde/o-que-e-mcp-saiba-para-que-serve-o-padrao-de-inteligencia-artificial/",
+      "data": "2026-11-27T20:39:16+00:00",
+      "resumo": "O protocolo MCP ajuda a automatizar tarefas em programações financeiras, gestão de nuvem e produtividade em tempo real O que é MCP? Saiba para que serve o padrão de inteligência artificial",
+      "nota": 5.14
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "data": "2026-11-27T14:00:00+00:00",
+      "resumo": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
+      "nota": 4.87
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nvidia hits pause on chip shipments to Southeast Asia",
+      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "data": "2026-11-26T20:03:54+00:00",
+      "resumo": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "nota": 4.12
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT quer assumir ligações e outras funções básicas no Android",
+      "link": "https://tecnoblog.net/noticias/chatgpt-quer-assumir-ligacoes-e-outras-funcoes-basicas-no-android/",
+      "data": "2026-11-27T19:36:27+00:00",
+      "resumo": "Código do app indica testes para fazer chamadas, ler e enviar SMS, controlar mídia e interpretar o que aparece na tela do celular. ChatGPT quer assumir ligações e outras funções básicas no Android",
+      "nota": 4.1
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Galaxy Watch 8 tem oferta agressiva e cai para menos de R$ 1 mil na Black Week",
+      "link": "https://tecnoblog.net/achados/galaxy-watch-8-tem-oferta-agressiva-e-cai-para-menos-de-r-1-mil-na-black-week/",
+      "data": "2026-11-26T20:37:51+00:00",
+      "resumo": "Galaxy Watch 8 de 44 mm com tela AMOLED e Google Gemini recebe excelente desconto com cupom e pagamento via Pix na Amazon Galaxy Watch 8 tem oferta agressiva e cai para menos de R$ 1 mil na Black Week",
+      "nota": 3.14
+    }
+  ]
+}
