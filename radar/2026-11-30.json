@@ -1,0 +1,328 @@
+{
+  "gerado_em": "2026-11-30T21:41:23+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "Google",
+      "titulo": "How agents are reshaping software engineering",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "data": "2026-11-30T17:00:00+00:00",
+      "resumo": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "nota": 10.8
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "data": "2026-11-30T08:00:00+00:00",
+      "resumo": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "nota": 10.43
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "data": "2026-11-30T00:00:00+00:00",
+      "resumo": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "nota": 10.1
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "data": "2026-11-30T15:10:04+00:00",
+      "resumo": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen models. […]",
+      "nota": 9.73
+    },
+    {
+      "fonte": "Google",
+      "titulo": "We're rolling out a new model training control for Search Services History.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "data": "2026-11-30T15:00:00+00:00",
+      "resumo": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "nota": 9.72
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "data": "2026-11-30T00:00:00+00:00",
+      "resumo": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "nota": 9.1
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "data": "2026-11-30T21:17:40+00:00",
+      "resumo": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "nota": 8.98
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "data": "2026-11-30T20:09:28+00:00",
+      "resumo": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "nota": 8.94
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "data": "2026-11-30T19:14:07+00:00",
+      "resumo": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair […]",
+      "nota": 8.9
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
+      "link": "https://tecnoblog.net/noticias/desenvolvedores-gastam-mais-com-gemini-do-que-com-claude-pela-primeira-vez/",
+      "data": "2026-11-30T18:54:40+00:00",
+      "resumo": "Mudança foi registrada no OpenRouter, plataforma que reúne modelos de IA. Lançamento do Gemini 4 Neon pode ter impulsionado IAs do Google. Desenvolvedores gastam mais com Gemini do que com Claude pela primeira vez",
+      "nota": 8.88
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "link": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "data": "2026-11-30T15:59:45+00:00",
+      "resumo": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "nota": 8.76
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "data": "2026-11-30T15:15:41+00:00",
+      "resumo": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that […]",
+      "nota": 8.73
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "data": "2026-11-30T13:47:50+00:00",
+      "resumo": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "nota": 8.67
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "link": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "data": "2026-11-30T13:14:30+00:00",
+      "resumo": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifically designed to support people and agents working together in the cloud, […]",
+      "nota": 8.65
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "data": "2026-11-30T17:00:00+00:00",
+      "resumo": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "nota": 7.8
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "This startup uses AI to predict building and bridge collapses from space",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "data": "2026-11-30T14:23:06+00:00",
+      "resumo": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "nota": 7.7
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "data": "2026-11-28T20:45:00+00:00",
+      "resumo": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "nota": 6.96
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The College Board says SAT test taker data was breached with help from AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "data": "2026-11-30T20:32:52+00:00",
+      "resumo": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+      "nota": 6.95
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "AI has helped crack the No. 1 problem in math. What now?",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "data": "2026-11-30T18:19:07+00:00",
+      "resumo": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
+      "nota": 6.86
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "data": "2026-11-30T17:22:08+00:00",
+      "resumo": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "nota": 6.82
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google backtracks on controversial AI training policy",
+      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "data": "2026-11-30T16:44:41+00:00",
+      "resumo": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "nota": 6.79
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Here’s what you need to know about AI’s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "data": "2026-11-30T16:40:30+00:00",
+      "resumo": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+      "nota": 6.79
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "link": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "data": "2026-11-30T15:45:19+00:00",
+      "resumo": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "nota": 6.75
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "link": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "data": "2026-11-30T15:05:53+00:00",
+      "resumo": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "nota": 6.73
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "data": "2026-11-30T15:03:11+00:00",
+      "resumo": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+      "nota": 6.72
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "AutoFA: Towards Targeted AI Improvement",
+      "link": "https://huggingface.co/blog/nvidia/autofa",
+      "data": "2026-11-30T13:56:10+00:00",
+      "resumo": "",
+      "nota": 6.68
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Greater Zurich: A frontier lab for physical AI",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "data": "2026-11-30T13:00:00+00:00",
+      "resumo": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
+      "nota": 6.64
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Edge AI in wonderland",
+      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "data": "2026-11-30T11:16:32+00:00",
+      "resumo": "",
+      "nota": 6.57
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "AI learns from us. How can we learn from AI?",
+      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
+      "data": "2026-11-30T10:00:00+00:00",
+      "resumo": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores…",
+      "nota": 6.51
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "data": "2026-11-29T21:29:31+00:00",
+      "resumo": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "nota": 5.99
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Amazon takes another shot at productivity software, this time with AI agents",
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "data": "2026-11-30T20:13:36+00:00",
+      "resumo": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "nota": 5.94
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "data": "2026-11-28T17:46:47+00:00",
+      "resumo": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "nota": 5.84
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Apple fecha parcerias com jornais para levar notícias à Siri AI",
+      "link": "https://tecnoblog.net/noticias/apple-fecha-parcerias-com-jornais-para-levar-noticias-a-siri-ai/",
+      "data": "2026-11-30T17:56:59+00:00",
+      "resumo": "Parcerias incluem BBC, CNN, Guardian e Washington Post, mas nenhum veículo brasileiro foi citado. Apple fecha parcerias com jornais para levar notícias à Siri AI",
+      "nota": 5.84
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "data": "2026-11-30T14:40:03+00:00",
+      "resumo": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "nota": 5.71
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "data": "2026-11-28T14:00:00+00:00",
+      "resumo": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "nota": 5.68
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "TV 4K LG QNED 65″ cai 36% em até 12x com cupom na Cyber Moday",
+      "link": "https://tecnoblog.net/achados/tv-4k-lg-qned-65-cai-36-em-ate-12x-com-cupom-na-cyber-moday/",
+      "data": "2026-11-30T21:31:52+00:00",
+      "resumo": "Smart TV 4K LG QNED70 de 2026 com painel com Mini LED e assistente de IA recebe oferta em até 12x sem juros com cupom no AliExpress TV 4K LG QNED 65″ cai 36% em até 12x com cupom na Cyber Moday",
+      "nota": 4.99
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Desenvolvedor do Linux remove código para “calar” IAs que apontam bugs",
+      "link": "https://tecnoblog.net/noticias/desenvolvedor-do-linux-remove-codigo-para-calar-ias-que-apontam-bugs/",
+      "data": "2026-11-30T19:41:29+00:00",
+      "resumo": "Ferramentas de IA estavam reportando falhas em um driver do Linux praticamente sem uso. A solução? Remover as suas 9 mil linhas de código. Desenvolvedor do Linux remove código para “calar” IAs que apontam bugs",
+      "nota": 4.92
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Exclusivo Prime: Galaxy Watch 8 volta a ficar baratinho na Cyber Monday",
+      "link": "https://tecnoblog.net/achados/exclusivo-prime-galaxy-watch-8-volta-a-ficar-baratinho-na-cyber-monday/",
+      "data": "2026-11-30T17:32:46+00:00",
+      "resumo": "Galaxy Watch 8 de 40 mm com tela AMOLED, GPS e suporte ao Galaxy AI fica abaixo dos R$ 1 mil com cupom exclusivo para assinantes do Amazon Prime Exclusivo Prime: Galaxy Watch 8 volta a ficar baratinho na Cyber Monday",
+      "nota": 4.83
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Amazon anuncia “pacote Office” com IA para brigar com Microsoft e Google",
+      "link": "https://tecnoblog.net/noticias/amazon-anuncia-pacote-office-com-ia-para-brigar-com-microsoft-e-google/",
+      "data": "2026-11-30T16:35:06+00:00",
+      "resumo": "Amazon revelou o Quick Docs, o Quick Sheets e o Quick Slides na plataforma AWS Quick para concorrer com o Microsoft 365 e o Google Workspace. Amazon anuncia “pacote Office” com IA para brigar com Microsoft e Google",
+      "nota": 4.79
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Startup cria chatbot de IA com criptografia de ponta a ponta",
+      "link": "https://tecnoblog.net/noticias/startup-cria-chatbot-de-ia-com-criptografia-de-ponta-a-ponta/",
+      "data": "2026-11-30T14:46:44+00:00",
+      "resumo": "O Bel-0 processa perguntas criptografadas na nuvem. Demonstração pública ainda usa chave compartilhada e não deve receber dados sensíveis. Startup cria chatbot de IA com criptografia de ponta a ponta",
+      "nota": 4.71
+    }
+  ]
+}
