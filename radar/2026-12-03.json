@@ -1,0 +1,329 @@
+{
+  "gerado_em": "2026-12-03T10:43:30+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "OpenAI",
+      "titulo": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "data": "2026-12-02T20:00:00+00:00",
+      "resumo": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "nota": 11.39
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "data": "2026-12-02T00:00:00+00:00",
+      "resumo": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "nota": 10.55
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "data": "2026-12-02T19:01:43+00:00",
+      "resumo": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+      "nota": 10.35
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "data": "2026-12-02T14:30:00+00:00",
+      "resumo": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]",
+      "nota": 10.16
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "data": "2026-12-02T08:00:00+00:00",
+      "resumo": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "nota": 9.89
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "data": "2026-12-02T01:05:00+00:00",
+      "resumo": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "nota": 9.6
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "data": "2026-12-01T18:59:25+00:00",
+      "resumo": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "nota": 9.34
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "data": "2026-12-02T14:35:00+00:00",
+      "resumo": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "nota": 9.16
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "data": "2026-12-02T13:00:00+00:00",
+      "resumo": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "nota": 9.09
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "data": "2026-12-03T10:28:30+00:00",
+      "resumo": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from […]",
+      "nota": 8.99
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "data": "2026-12-02T00:00:00+00:00",
+      "resumo": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "nota": 8.55
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "data": "2026-12-02T00:00:00+00:00",
+      "resumo": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "nota": 8.55
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "data": "2026-12-02T20:00:00+00:00",
+      "resumo": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "nota": 8.39
+    },
+    {
+      "fonte": "Google",
+      "titulo": "How agents are reshaping software engineering",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "data": "2026-11-30T17:00:00+00:00",
+      "resumo": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "nota": 8.26
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "data": "2026-12-01T16:30:00+00:00",
+      "resumo": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "nota": 8.24
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "OpenAI libera agente 24×7 para mais usuários",
+      "link": "https://tecnoblog.net/noticias/openai-libera-agente-24x7-para-mais-usuarios/",
+      "data": "2026-12-02T14:30:00+00:00",
+      "resumo": "Ferramenta chega aos assinantes do plano Plus. Novidade está disponível no Brasil. OpenAI libera agente 24×7 para mais usuários",
+      "nota": 8.16
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "data": "2026-12-02T14:00:00+00:00",
+      "resumo": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
+      "nota": 8.14
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "data": "2026-12-03T02:10:36+00:00",
+      "resumo": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "nota": 7.64
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic seemed poised to end privacy — then its research dropped",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "data": "2026-12-01T21:07:43+00:00",
+      "resumo": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]",
+      "nota": 7.43
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "data": "2026-12-01T20:45:10+00:00",
+      "resumo": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to \"fundamentally shift the perception of Google Search […]",
+      "nota": 7.42
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "data": "2026-12-02T19:21:36+00:00",
+      "resumo": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "nota": 7.36
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "data": "2026-12-01T18:00:22+00:00",
+      "resumo": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]",
+      "nota": 7.3
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Muse Charm launches this week, and it’s going on sale today",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "data": "2026-12-01T17:34:13+00:00",
+      "resumo": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]",
+      "nota": 7.29
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "data": "2026-12-01T17:45:00+00:00",
+      "resumo": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "nota": 7.29
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "data": "2026-12-02T17:02:00+00:00",
+      "resumo": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "nota": 7.26
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "data": "2026-12-02T15:59:23+00:00",
+      "resumo": "",
+      "nota": 7.22
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "data": "2026-12-02T16:00:00+00:00",
+      "resumo": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule […]",
+      "nota": 7.22
+    },
+    {
+      "fonte": "Google",
+      "titulo": "We're rolling out a new model training control for Search Services History.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "data": "2026-11-30T15:00:00+00:00",
+      "resumo": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "nota": 7.18
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "data": "2026-12-02T13:01:50+00:00",
+      "resumo": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "nota": 7.1
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "data": "2026-12-01T10:00:47+00:00",
+      "resumo": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]",
+      "nota": 6.97
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "link": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "data": "2026-12-01T10:00:02+00:00",
+      "resumo": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]",
+      "nota": 6.97
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "data": "2026-12-02T01:19:00+00:00",
+      "resumo": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]",
+      "nota": 6.61
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "You can now use Claude by talking to your Apple Watch",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "data": "2026-12-01T23:25:16+00:00",
+      "resumo": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
+      "nota": 6.53
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "data": "2026-12-01T22:23:50+00:00",
+      "resumo": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]",
+      "nota": 6.49
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google will allow you to opt out of AI training without losing your search history",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "data": "2026-12-01T22:15:33+00:00",
+      "resumo": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI […]",
+      "nota": 6.48
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "data": "2026-12-02T20:46:53+00:00",
+      "resumo": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "nota": 6.42
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "data": "2026-12-02T19:29:16+00:00",
+      "resumo": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "nota": 6.37
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "data": "2026-12-02T16:00:00+00:00",
+      "resumo": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "nota": 6.22
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Building the next cognitive network",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "data": "2026-12-01T15:00:00+00:00",
+      "resumo": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+      "nota": 6.18
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Securing the enterprise with AI detection and response",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "data": "2026-12-01T13:00:00+00:00",
+      "resumo": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed…",
+      "nota": 6.09
+    }
+  ]
+}
