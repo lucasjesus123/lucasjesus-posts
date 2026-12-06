@@ -1,0 +1,328 @@
+{
+  "gerado_em": "2026-12-06T08:53:06+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "OpenAI",
+      "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "data": "2026-12-05T09:00:00+00:00",
+      "resumo": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "nota": 10.0
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "data": "2026-12-05T20:22:40+00:00",
+      "resumo": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "nota": 9.48
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "data": "2026-12-05T19:49:32+00:00",
+      "resumo": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "nota": 9.46
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
+      "data": "2026-12-03T14:00:00+00:00",
+      "resumo": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "nota": 9.21
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "data": "2026-12-04T16:00:00+00:00",
+      "resumo": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "nota": 8.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "data": "2026-12-05T00:14:47+00:00",
+      "resumo": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "nota": 7.64
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Introducing mid-conversation instructions in the Gemini API",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "data": "2026-12-03T18:00:00+00:00",
+      "resumo": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "nota": 7.38
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "data": "2026-12-05T15:00:00+00:00",
+      "resumo": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "nota": 7.25
+    },
+    {
+      "fonte": "Google",
+      "titulo": "3 Gemini holiday trends — and prompts to try",
+      "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "data": "2026-12-03T14:00:00+00:00",
+      "resumo": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "nota": 7.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "data": "2026-12-04T13:57:34+00:00",
+      "resumo": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "nota": 7.21
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Sierra completes 3 months of work in 2 days with Codex",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "data": "2026-12-04T00:00:00+00:00",
+      "resumo": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "nota": 6.63
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "data": "2026-12-04T21:02:42+00:00",
+      "resumo": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "nota": 6.51
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "data": "2026-12-05T18:51:03+00:00",
+      "resumo": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "nota": 6.42
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "data": "2026-12-03T18:00:00+00:00",
+      "resumo": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
+      "nota": 6.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "The latest AI news we announced in November 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "data": "2026-12-03T17:00:00+00:00",
+      "resumo": "Here are Google’s latest AI updates from November 2026",
+      "nota": 6.34
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "data": "2026-12-04T15:30:06+00:00",
+      "resumo": "",
+      "nota": 6.28
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "data": "2026-12-04T13:00:00+00:00",
+      "resumo": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "nota": 6.17
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Meta peita ChatGPT e libera agente 24×7 de graça no Brasil",
+      "link": "https://tecnoblog.net/noticias/meta-peita-chatgpt-e-libera-agente-24x7-de-graca-no-brasil/",
+      "data": "2026-12-03T12:10:00+00:00",
+      "resumo": "Ferramenta Muse tem apps para Android, iPhone e Mac, além de estar disponível no WhatsApp. Meta peita ChatGPT e libera agente 24×7 de graça no Brasil",
+      "nota": 6.14
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
+      "data": "2026-12-03T12:00:00+00:00",
+      "resumo": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "nota": 6.13
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "data": "2026-12-04T12:00:00+00:00",
+      "resumo": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "nota": 6.13
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "data": "2026-12-03T20:22:46+00:00",
+      "resumo": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]",
+      "nota": 5.48
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "data": "2026-12-03T19:59:55+00:00",
+      "resumo": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "nota": 5.46
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "data": "2026-12-03T16:00:33+00:00",
+      "resumo": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]",
+      "nota": 5.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Dew’s new web browser is an Arc alternative with AI agents",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "data": "2026-12-03T15:17:42+00:00",
+      "resumo": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "nota": 5.27
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "data": "2026-12-03T14:20:33+00:00",
+      "resumo": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "nota": 5.23
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "data": "2026-12-03T23:15:00+00:00",
+      "resumo": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "nota": 4.6
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "data": "2026-12-03T22:59:14+00:00",
+      "resumo": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
+      "nota": 4.59
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "data": "2026-12-03T22:22:38+00:00",
+      "resumo": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "nota": 4.56
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
+      "link": "https://tecnoblog.net/responde/para-que-serve-o-muse-da-meta-saiba-por-que-e-diferente-da-meta-ai/",
+      "data": "2026-12-03T20:34:45+00:00",
+      "resumo": "O Muse da Meta atua na automatização de rotinas online ao redigir e-mails, gerenciar reservas, acompanhar preços na web e outras atividades de múltiplas etapas Para que serve o Muse da Meta? Saiba por que é diferente da Meta AI",
+      "nota": 4.49
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "data": "2026-12-03T16:40:08+00:00",
+      "resumo": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "nota": 4.32
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Rethinking governance for AI at scale",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "data": "2026-12-03T14:00:00+00:00",
+      "resumo": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
+      "nota": 4.21
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Building for two complementary modes of AI work",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "data": "2026-12-03T14:00:00+00:00",
+      "resumo": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
+      "nota": 4.21
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
+      "link": "https://tecnoblog.net/noticias/gpt-surpreende-pesquisadores-e-resolve-em-horas-desafio-criado-em-meses/",
+      "data": "2026-12-03T12:06:18+00:00",
+      "resumo": "Teste do instituto britânico de segurança de IA foi superado por uma versão preliminar do modelo por cerca de US$ 50 em tokens. GPT surpreende pesquisadores e resolve em horas desafio criado em meses",
+      "nota": 4.13
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "data": "2026-12-04T19:48:39+00:00",
+      "resumo": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "nota": 3.46
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Galaxy Buds 4 já teve menor preço, mas sai em 12x sem juros para presentear",
+      "link": "https://tecnoblog.net/achados/galaxy-buds-4-ja-teve-menor-preco-mas-sai-em-12x-sem-juros-para-presentear/",
+      "data": "2026-12-03T16:16:28+00:00",
+      "resumo": "Galaxy Buds 4 têm funções de IA e áudio Hi-Fi; fones da Samsung recebem desconto de 38% no prazo na Amazon e são boa opção de presente no Natal Galaxy Buds 4 já teve menor preço, mas sai em 12x sem juros para presentear",
+      "nota": 3.31
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Chega pro Natal: TV LG QNED de 75″ baixa 40% com cupom no Magalu",
+      "link": "https://tecnoblog.net/achados/chega-pro-natal-tv-lg-qned-de-75-baixa-41-com-cupom-no-magalu/",
+      "data": "2026-12-04T13:10:44+00:00",
+      "resumo": "Smart TV LG QNED70 de 75\" traz painel 4K com tecnologia avançada de cores e IA que recomenda conteúdos; televisor sai 40% mais em conta no Pix com cupom Chega pro Natal: TV LG QNED de 75″ baixa 40% com cupom no Magalu",
+      "nota": 3.18
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Instagram vai esconder conteúdo de IA não sinalizado",
+      "link": "https://tecnoblog.net/noticias/instagram-vai-esconder-conteudo-de-ia-nao-sinalizado/",
+      "data": "2026-12-03T12:55:04+00:00",
+      "resumo": "Fotos e vídeos gerados com inteligência artificial não serão mais recomendados. Medida também vale para Facebook. Instagram vai esconder conteúdo de IA não sinalizado",
+      "nota": 3.17
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "EUA descartam risco à criptografia pós-quântica",
+      "link": "https://tecnoblog.net/noticias/eua-descartam-risco-a-criptografia-pos-quantica-apos-descoberta-da-anthropic/",
+      "data": "2026-12-03T10:02:59+00:00",
+      "resumo": "Governo diz que descoberta da Anthropic não ameaça sistemas atuais. EUA descartam risco à criptografia pós-quântica",
+      "nota": 3.05
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "data": "2026-12-03T21:38:30+00:00",
+      "resumo": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "nota": 2.53
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "link": "https://tecnoblog.net/noticias/linkedin-quer-reduzir-ia-nos-posts-mas-dados-mostram-o-oposto/",
+      "data": "2026-12-03T19:18:28+00:00",
+      "resumo": "Levantamento classificou 40% das publicações como geradas por inteligência artificial. LinkedIn quer reduzir IA nos posts, mas dados mostram o oposto",
+      "nota": 2.43
+    }
+  ]
+}
