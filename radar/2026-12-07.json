@@ -1,0 +1,153 @@
+{
+  "gerado_em": "2026-12-07T08:52:38+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "The Verge",
+      "titulo": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "data": "2026-12-06T16:21:15+00:00",
+      "resumo": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
+      "nota": 9.31
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "data": "2026-12-05T09:00:00+00:00",
+      "resumo": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "nota": 9.01
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "data": "2026-12-05T20:22:40+00:00",
+      "resumo": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "nota": 8.48
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "data": "2026-12-05T19:49:32+00:00",
+      "resumo": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "nota": 8.46
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "data": "2026-12-06T19:11:59+00:00",
+      "resumo": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
+      "nota": 7.43
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Expanding AI access for California’s public servants",
+      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "data": "2026-12-04T16:00:00+00:00",
+      "resumo": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "nota": 7.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "data": "2026-12-05T00:14:47+00:00",
+      "resumo": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "nota": 6.64
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "data": "2026-12-06T21:42:49+00:00",
+      "resumo": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "nota": 6.53
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "data": "2026-12-06T16:32:36+00:00",
+      "resumo": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "nota": 6.32
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "data": "2026-12-05T15:00:00+00:00",
+      "resumo": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
+      "nota": 6.26
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "DoorDash systems were hacked using ‘automated AI tools’",
+      "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "data": "2026-12-04T13:57:34+00:00",
+      "resumo": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted […]",
+      "nota": 6.21
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "data": "2026-12-04T21:02:42+00:00",
+      "resumo": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "nota": 5.51
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "data": "2026-12-05T18:51:03+00:00",
+      "resumo": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "nota": 5.42
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Ash: a leading Physical AI model built for the edge",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "data": "2026-12-04T15:30:06+00:00",
+      "resumo": "",
+      "nota": 5.28
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "The biggest obstacle to runaway AI is paying for compute",
+      "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "data": "2026-12-04T13:00:00+00:00",
+      "resumo": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "nota": 5.17
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "data": "2026-12-04T12:00:00+00:00",
+      "resumo": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
+      "nota": 5.13
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Ars Live: How to make sure AI benefits society",
+      "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+      "data": "2026-12-04T19:48:39+00:00",
+      "resumo": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+      "nota": 2.46
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Chega pro Natal: TV LG QNED de 75″ baixa 40% com cupom no Magalu",
+      "link": "https://tecnoblog.net/achados/chega-pro-natal-tv-lg-qned-de-75-baixa-41-com-cupom-no-magalu/",
+      "data": "2026-12-04T13:10:44+00:00",
+      "resumo": "Smart TV LG QNED70 de 75\" traz painel 4K com tecnologia avançada de cores e IA que recomenda conteúdos; televisor sai 40% mais em conta no Pix com cupom Chega pro Natal: TV LG QNED de 75″ baixa 40% com cupom no Magalu",
+      "nota": 2.18
+    }
+  ]
+}
