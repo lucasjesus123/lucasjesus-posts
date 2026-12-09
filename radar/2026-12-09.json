@@ -1,0 +1,329 @@
+{
+  "gerado_em": "2026-12-09T08:53:17+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "OpenAI",
+      "titulo": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "data": "2026-12-08T05:00:00+00:00",
+      "resumo": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "nota": 10.84
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "data": "2026-12-08T17:00:00+00:00",
+      "resumo": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "nota": 10.34
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "data": "2026-12-08T21:31:00+00:00",
+      "resumo": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research […]",
+      "nota": 9.53
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "data": "2026-12-08T18:00:00+00:00",
+      "resumo": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "nota": 9.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "data": "2026-12-08T17:00:00+00:00",
+      "resumo": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "nota": 9.34
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "data": "2026-12-08T17:00:00+00:00",
+      "resumo": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simple tweaks that sometimes would be done in more powerful editors like Photoshop or Canva. One […]",
+      "nota": 9.34
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "data": "2026-12-08T16:12:03+00:00",
+      "resumo": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "nota": 9.3
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "data": "2026-12-08T08:00:00+00:00",
+      "resumo": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "nota": 8.96
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "data": "2026-12-08T23:06:51+00:00",
+      "resumo": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
+      "nota": 8.59
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Concept raises $18M to teach AI agents how to be good coworkers",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "data": "2026-12-08T20:32:13+00:00",
+      "resumo": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
+      "nota": 8.49
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "data": "2026-12-08T19:45:07+00:00",
+      "resumo": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "nota": 8.45
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
+      "link": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
+      "data": "2026-12-08T18:31:18+00:00",
+      "resumo": "Novo modelo do Gemini identifica elementos individualmente e permite alterações em uma imagem sem impactar o restante da cena. Google lança Nano Banana 3, que permite editar cada objeto de uma imagem",
+      "nota": 8.4
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "data": "2026-12-07T18:00:00+00:00",
+      "resumo": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "nota": 8.38
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Canva’s new AI agent can design across its entire platform",
+      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+      "data": "2026-12-08T18:00:00+00:00",
+      "resumo": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you […]",
+      "nota": 8.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "data": "2026-12-08T16:00:00+00:00",
+      "resumo": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "nota": 8.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "data": "2026-12-08T11:00:00+00:00",
+      "resumo": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "nota": 8.09
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "data": "2026-12-07T23:21:34+00:00",
+      "resumo": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "nota": 7.6
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "data": "2026-12-07T18:26:12+00:00",
+      "resumo": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, […]",
+      "nota": 7.4
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "data": "2026-12-08T18:04:02+00:00",
+      "resumo": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
+      "nota": 7.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "data": "2026-12-08T18:00:00+00:00",
+      "resumo": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "nota": 7.38
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "data": "2026-12-08T17:14:00+00:00",
+      "resumo": "The new model rolls out across Google's Gemini ecosystem today.",
+      "nota": 7.35
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "data": "2026-12-08T17:00:00+00:00",
+      "resumo": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+      "nota": 7.34
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "data": "2026-12-07T15:47:33+00:00",
+      "resumo": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "nota": 7.29
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "data": "2026-12-08T15:01:22+00:00",
+      "resumo": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "nota": 7.26
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Como tirar o Muse do WhatsApp",
+      "link": "https://tecnoblog.net/responde/como-tirar-o-muse-do-whatsapp/",
+      "data": "2026-12-08T14:55:27+00:00",
+      "resumo": "Desativar o Muse do WhatsApp cancela o acesso imediato do agente de IA à sua conta do mensageiro Como tirar o Muse do WhatsApp",
+      "nota": 7.25
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "data": "2026-12-08T14:00:00+00:00",
+      "resumo": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "nota": 7.21
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "data": "2026-12-07T22:09:17+00:00",
+      "resumo": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]",
+      "nota": 6.55
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "link": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "data": "2026-12-08T19:40:46+00:00",
+      "resumo": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals, including Super Micro cofounder Yih-Shyan \"Wally\" Liaw, […]",
+      "nota": 6.45
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Microsoft president says AI models converse using \"language\" humans don't understand",
+      "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+      "data": "2026-12-08T19:44:47+00:00",
+      "resumo": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "nota": 6.45
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+      "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "data": "2026-12-08T18:21:20+00:00",
+      "resumo": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as Congress' balance of power shifts. Smith said that IT teams across universities, utilities, and every other sector […]",
+      "nota": 6.39
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "data": "2026-12-08T16:00:00+00:00",
+      "resumo": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest […]",
+      "nota": 6.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "data": "2026-12-08T16:00:00+00:00",
+      "resumo": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+      "nota": 6.3
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Apple pode criar uma App Store para agentes de IA",
+      "link": "https://tecnoblog.net/noticias/apple-pode-criar-uma-app-store-para-agentes-de-ia/",
+      "data": "2026-12-07T15:48:58+00:00",
+      "resumo": "Uma das propostas prevê instalar automaticamente o agente de IA junto com o app baixado pelo usuário. Apple pode criar uma App Store para agentes de IA",
+      "nota": 6.29
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Roblox brings its AI game-creation tool Build to the US",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "data": "2026-12-08T15:41:08+00:00",
+      "resumo": "Roblox says Build has been used by more than 1.3 million players to create more than 300,000 games.",
+      "nota": 6.28
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The Verge’s 2026 in review",
+      "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "data": "2026-12-08T13:35:49+00:00",
+      "resumo": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep straight the AI breakthroughs from the AI security disasters, the CEO scandals from the RAM […]",
+      "nota": 6.2
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "New York Times sues SpaceX over Grok copyright infringement",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "data": "2026-12-08T11:35:34+00:00",
+      "resumo": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says SpaceX promotes Grok as a source of news and claims the chatbot regurgitates or \"closely […]",
+      "nota": 6.11
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "data": "2026-12-07T11:21:08+00:00",
+      "resumo": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "nota": 6.1
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "data": "2026-12-07T21:23:35+00:00",
+      "resumo": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "nota": 5.52
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Suno wants to redefine what counts as AI-generated music with new label",
+      "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "data": "2026-12-07T20:00:00+00:00",
+      "resumo": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
+      "nota": 5.46
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "data": "2026-12-07T18:28:21+00:00",
+      "resumo": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+      "nota": 5.4
+    }
+  ]
+}
