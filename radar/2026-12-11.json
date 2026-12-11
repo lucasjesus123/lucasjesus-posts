@@ -1,0 +1,329 @@
+{
+  "gerado_em": "2026-12-11T08:53:32+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "The Verge",
+      "titulo": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "data": "2026-12-10T21:59:56+00:00",
+      "resumo": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "nota": 10.55
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "data": "2026-12-10T08:00:00+00:00",
+      "resumo": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "nota": 9.96
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Try your Google AI Ultra plan in eligible coding agents",
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "data": "2026-12-09T22:30:00+00:00",
+      "resumo": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "nota": 9.57
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google’s new Gemini transcription models are built right into the app",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "data": "2026-12-10T19:29:32+00:00",
+      "resumo": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new […]",
+      "nota": 9.44
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "data": "2026-12-09T18:00:00+00:00",
+      "resumo": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "nota": 9.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "data": "2026-12-10T17:00:00+00:00",
+      "resumo": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "nota": 9.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "data": "2026-12-10T17:00:00+00:00",
+      "resumo": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "nota": 9.34
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "data": "2026-12-09T16:00:00+00:00",
+      "resumo": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "nota": 9.3
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "data": "2026-12-10T15:00:00+00:00",
+      "resumo": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "nota": 9.25
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "data": "2026-12-10T14:00:00+00:00",
+      "resumo": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "nota": 9.21
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "data": "2026-12-10T12:00:00+00:00",
+      "resumo": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "nota": 9.13
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "data": "2026-12-11T07:41:20+00:00",
+      "resumo": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "nota": 8.95
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "data": "2026-12-09T23:19:04+00:00",
+      "resumo": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The […]",
+      "nota": 8.6
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "data": "2026-12-10T18:49:39+00:00",
+      "resumo": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "nota": 8.41
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "data": "2026-12-10T17:00:00+00:00",
+      "resumo": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "nota": 8.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "data": "2026-12-08T17:00:00+00:00",
+      "resumo": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "nota": 8.34
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "data": "2026-12-10T17:00:35+00:00",
+      "resumo": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+      "nota": 8.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "data": "2026-12-10T16:00:00+00:00",
+      "resumo": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "nota": 8.3
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "data": "2026-12-09T09:00:00+00:00",
+      "resumo": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "nota": 8.0
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "data": "2026-12-09T22:26:39+00:00",
+      "resumo": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "nota": 7.56
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Google entra na onda de agentes fofinhos e lança Gemini Minis",
+      "link": "https://tecnoblog.net/noticias/google-entra-na-onda-de-agentes-fofinhos-e-lanca-gemini-minis/",
+      "data": "2026-12-09T19:14:05+00:00",
+      "resumo": "Assistentes de IA personalizáveis podem assumir tarefas recorrentes e colaborar em documentos, planilhas e conversas no Google Workspace. Google entra na onda de agentes fofinhos e lança Gemini Minis",
+      "nota": 7.43
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "data": "2026-12-09T19:00:00+00:00",
+      "resumo": "Anthropic is also releasing a curated page of public artifacts.",
+      "nota": 7.42
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "data": "2026-12-08T18:00:00+00:00",
+      "resumo": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "nota": 7.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "data": "2026-12-09T17:50:19+00:00",
+      "resumo": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "nota": 7.37
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Cryptography for normies",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "data": "2026-12-10T17:37:01+00:00",
+      "resumo": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors and speculation, it's hard to avoid feeling anxious about the possibility of AI breaking […]",
+      "nota": 7.36
+    },
+    {
+      "fonte": "Google",
+      "titulo": "We’re co-designing an AI research assistant for policymakers.",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "data": "2026-12-09T17:00:00+00:00",
+      "resumo": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "nota": 7.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "data": "2026-12-08T17:00:00+00:00",
+      "resumo": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "nota": 7.34
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "data": "2026-12-10T16:39:55+00:00",
+      "resumo": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "nota": 7.32
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "data": "2026-12-08T16:12:03+00:00",
+      "resumo": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]",
+      "nota": 7.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "data": "2026-12-10T15:20:13+00:00",
+      "resumo": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "nota": 7.27
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Meet the man who designed Anthropic’s wild corporate structure",
+      "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "data": "2026-12-10T15:00:00+00:00",
+      "resumo": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven founders in an LLC, and a failsafe mechanism that allows the […]",
+      "nota": 7.25
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "data": "2026-12-10T14:58:02+00:00",
+      "resumo": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "nota": 7.25
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "data": "2026-12-09T14:54:05+00:00",
+      "resumo": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+      "nota": 7.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google is rolling out its Gemini AI agent for work",
+      "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+      "data": "2026-12-09T14:30:00+00:00",
+      "resumo": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in the cloud, meaning […]",
+      "nota": 7.23
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "I wore Google’s trendy new AI glasses for a week",
+      "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "data": "2026-12-10T14:00:00+00:00",
+      "resumo": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos. Its top […]",
+      "nota": 7.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "data": "2026-12-10T21:28:16+00:00",
+      "resumo": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems it supplies to regional cloud providers, as reported earlier by Bloomberg. \"Had […]",
+      "nota": 6.52
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "data": "2026-12-09T21:17:22+00:00",
+      "resumo": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "nota": 6.52
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "data": "2026-12-10T21:14:59+00:00",
+      "resumo": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "nota": 6.51
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+      "link": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
+      "data": "2026-12-10T20:07:12+00:00",
+      "resumo": "Diferente dos chatbots tradicionais, os agentes de inteligência artificial atuam sozinhos para cumprir metas em aplicativos conectados O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+      "nota": 6.47
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "data": "2026-12-10T17:25:57+00:00",
+      "resumo": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "nota": 6.36
+    }
+  ]
+}
