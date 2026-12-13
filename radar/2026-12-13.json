@@ -1,0 +1,312 @@
+{
+  "gerado_em": "2026-12-13T08:53:25+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "The Verge",
+      "titulo": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "data": "2026-12-12T19:13:02+00:00",
+      "resumo": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "nota": 9.43
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "data": "2026-12-11T19:00:00+00:00",
+      "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "nota": 9.42
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "data": "2026-12-11T19:00:00+00:00",
+      "resumo": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "nota": 9.42
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "data": "2026-12-10T21:59:56+00:00",
+      "resumo": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]",
+      "nota": 8.55
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "data": "2026-12-12T18:00:00+00:00",
+      "resumo": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "nota": 8.38
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "data": "2026-12-12T17:24:57+00:00",
+      "resumo": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "nota": 8.36
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "data": "2026-12-11T00:00:00+00:00",
+      "resumo": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "nota": 7.63
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "data": "2026-12-12T17:27:55+00:00",
+      "resumo": "OpenAI reportedly missed most of its revenue targets in November.",
+      "nota": 7.36
+    },
+    {
+      "fonte": "Google",
+      "titulo": "New updates to SynthID Detector",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "data": "2026-12-10T17:00:00+00:00",
+      "resumo": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "nota": 7.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Search Live adds new visual responses for your voice conversations.",
+      "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "data": "2026-12-10T17:00:00+00:00",
+      "resumo": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "nota": 7.34
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "data": "2026-12-10T15:00:00+00:00",
+      "resumo": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "nota": 7.25
+    },
+    {
+      "fonte": "Google DeepMind",
+      "titulo": "Easing power grid congestion",
+      "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "data": "2026-12-11T14:59:34+00:00",
+      "resumo": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "nota": 7.25
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "data": "2026-12-10T14:00:00+00:00",
+      "resumo": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "nota": 7.21
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "data": "2026-12-10T12:00:00+00:00",
+      "resumo": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "nota": 7.13
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "data": "2026-12-11T07:41:20+00:00",
+      "resumo": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "nota": 6.95
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Gemini in Chrome can now automatically apply saved AI skills",
+      "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "data": "2026-12-10T18:49:39+00:00",
+      "resumo": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+      "nota": 6.41
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Playground is expanding to more countries and languages around the world.",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "data": "2026-12-10T17:00:00+00:00",
+      "resumo": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "nota": 6.34
+    },
+    {
+      "fonte": "Google DeepMind",
+      "titulo": "Accurate, robust transcription for real-world audio",
+      "link": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "data": "2026-12-10T17:06:40+00:00",
+      "resumo": "",
+      "nota": 6.34
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "data": "2026-12-10T17:00:35+00:00",
+      "resumo": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+      "nota": 6.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Our work with the Farm Bureau to support U.S. farmers",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "data": "2026-12-10T16:00:00+00:00",
+      "resumo": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "nota": 6.3
+    },
+    {
+      "fonte": "Google DeepMind",
+      "titulo": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "data": "2026-12-10T13:59:25+00:00",
+      "resumo": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "nota": 6.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "data": "2026-12-11T13:00:00+00:00",
+      "resumo": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "nota": 6.17
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "data": "2026-12-12T12:00:00+00:00",
+      "resumo": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "nota": 6.13
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "data": "2026-12-11T23:13:05+00:00",
+      "resumo": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "nota": 5.6
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Laboratório na China restringe IA por riscos a sistemas de criptografia",
+      "link": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
+      "data": "2026-12-11T19:24:49+00:00",
+      "resumo": "MiniMax reduziu capacidades do M4 após modelo avançar em pesquisas de sistemas criptográficos. Empresa não detalha quais foram analisados. Laboratório na China restringe IA por riscos a sistemas de criptografia",
+      "nota": 5.44
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Instinct brings its AI agent to Google Messages with RCS support",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "data": "2026-12-10T16:39:55+00:00",
+      "resumo": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "nota": 5.32
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "data": "2026-12-11T16:05:06+00:00",
+      "resumo": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "nota": 5.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "data": "2026-12-10T15:20:13+00:00",
+      "resumo": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "nota": 5.27
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "data": "2026-12-10T14:58:02+00:00",
+      "resumo": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+      "nota": 5.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "data": "2026-12-11T09:07:13+00:00",
+      "resumo": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "nota": 5.01
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google engineer resigns over ‘reckless pace of AI development’",
+      "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "data": "2026-12-10T21:14:59+00:00",
+      "resumo": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+      "nota": 4.51
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+      "link": "https://tecnoblog.net/responde/o-que-e-um-agente-de-ia-conheca-as-opcoes-prontas-para-uso-pessoal/",
+      "data": "2026-12-10T20:07:12+00:00",
+      "resumo": "Diferente dos chatbots tradicionais, os agentes de inteligência artificial atuam sozinhos para cumprir metas em aplicativos conectados O que é um agente de IA? Conheça as opções prontas para uso pessoal",
+      "nota": 4.47
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+      "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "data": "2026-12-10T17:25:57+00:00",
+      "resumo": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+      "nota": 4.36
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Nubank: cliente poderá usar IA para gerenciar conta",
+      "link": "https://tecnoblog.net/noticias/nubank-cliente-podera-usar-ia-para-gerenciar-conta/",
+      "data": "2026-12-10T15:53:48+00:00",
+      "resumo": "CEO do Nubank, David Vélez, espera permitir o uso de agentes de IA externos nas contas dos clientes a partir de 2027. Nubank: cliente poderá usar IA para gerenciar conta",
+      "nota": 4.29
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+      "link": "https://tecnoblog.net/noticias/openai-revela-quanto-o-chatgpt-consome-de-agua-e-energia-por-pedido/",
+      "data": "2026-12-10T15:02:51+00:00",
+      "resumo": "Estudo estima gasto médio de 0,97 ml de água e 2,9 Wh de eletricidade por solicitação feita ao ChatGPT e ao Codex. OpenAI revela quanto o ChatGPT consome de água e energia por pedido",
+      "nota": 4.26
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "data": "2026-12-10T13:00:00+00:00",
+      "resumo": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "nota": 4.17
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Tela grande e acessível: TV LG QNED 75″ tem desconto de quase R$ 3 mil em até 12x",
+      "link": "https://tecnoblog.net/achados/tela-grande-e-acessivel-tv-lg-qned-75-tem-desconto-de-quase-r-3-mil-em-ate-12x/",
+      "data": "2026-12-10T20:30:14+00:00",
+      "resumo": "Smart TV 4K LG QNED70 de 75 polegadas tem painel com iluminação Mini LED e sistema de concierge com IA; oferta com cupom baixa preço em 40% e permite parcelamento Tela grande e acessível: TV LG QNED 75″ tem desconto de quase R$ 3 mil em até 12x",
+      "nota": 3.48
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "data": "2026-12-10T19:48:22+00:00",
+      "resumo": "Panos Panay hints at smart glasses and various form factors.",
+      "nota": 3.45
+    }
+  ]
+}
