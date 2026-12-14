@@ -1,0 +1,129 @@
+{
+  "gerado_em": "2026-12-14T08:54:28+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "data": "2026-12-13T19:33:17+00:00",
+      "resumo": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "nota": 8.44
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Researchers derailed AI cyberattacks with video games",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "data": "2026-12-12T19:13:02+00:00",
+      "resumo": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]",
+      "nota": 8.43
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "data": "2026-12-11T19:00:00+00:00",
+      "resumo": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "nota": 8.42
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "data": "2026-12-11T19:00:00+00:00",
+      "resumo": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major […]",
+      "nota": 8.42
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "There’s more to the AI viking slop that’s circulating the internet",
+      "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "data": "2026-12-13T16:00:00+00:00",
+      "resumo": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "nota": 8.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "data": "2026-12-12T18:00:00+00:00",
+      "resumo": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "nota": 7.38
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI’s new water and power numbers are missing the big picture",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "data": "2026-12-12T17:24:57+00:00",
+      "resumo": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]",
+      "nota": 7.35
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "data": "2026-12-13T15:00:00+00:00",
+      "resumo": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "nota": 7.25
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI reportedly sees major revenue slowdown",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "data": "2026-12-12T17:27:55+00:00",
+      "resumo": "OpenAI reportedly missed most of its revenue targets in November.",
+      "nota": 6.36
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "data": "2026-12-11T13:00:00+00:00",
+      "resumo": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
+      "nota": 5.17
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "AI fan films have none of their low-budget predecessors’ human charm",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "data": "2026-12-12T12:00:00+00:00",
+      "resumo": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet […]",
+      "nota": 5.13
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "data": "2026-12-11T23:13:05+00:00",
+      "resumo": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including […]",
+      "nota": 4.6
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Laboratório na China restringe IA por riscos a sistemas de criptografia",
+      "link": "https://tecnoblog.net/noticias/laboratorio-na-china-restringe-ia-por-riscos-a-criptografia-da-internet/",
+      "data": "2026-12-11T19:24:49+00:00",
+      "resumo": "MiniMax reduziu capacidades do M4 após modelo avançar em pesquisas de sistemas criptográficos. Empresa não detalha quais foram analisados. Laboratório na China restringe IA por riscos a sistemas de criptografia",
+      "nota": 4.44
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "data": "2026-12-11T16:05:06+00:00",
+      "resumo": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "nota": 4.3
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "After outcry, Chamberlain decides it doesn’t own your data",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "data": "2026-12-11T09:07:13+00:00",
+      "resumo": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. […]",
+      "nota": 4.01
+    }
+  ]
+}
