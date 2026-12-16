@@ -1,0 +1,329 @@
+{
+  "gerado_em": "2026-12-16T08:52:42+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "OpenAI",
+      "titulo": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "data": "2026-12-15T18:00:00+00:00",
+      "resumo": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "nota": 10.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "data": "2026-12-15T18:00:00+00:00",
+      "resumo": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "nota": 10.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "data": "2026-12-15T23:35:00+00:00",
+      "resumo": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "nota": 9.61
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Muse AI now has a Windows app",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "data": "2026-12-15T18:46:25+00:00",
+      "resumo": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. […]",
+      "nota": 9.41
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "data": "2026-12-14T18:00:00+00:00",
+      "resumo": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "nota": 9.38
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "data": "2026-12-14T18:00:00+00:00",
+      "resumo": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "nota": 9.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "data": "2026-12-15T17:30:00+00:00",
+      "resumo": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "nota": 9.36
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "data": "2026-12-15T16:30:00+00:00",
+      "resumo": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]",
+      "nota": 9.32
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "data": "2026-12-15T08:00:00+00:00",
+      "resumo": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "nota": 8.96
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "data": "2026-12-15T06:00:00+00:00",
+      "resumo": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "nota": 8.88
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Gemini’s computer use is now free on Mac",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "data": "2026-12-15T21:45:14+00:00",
+      "resumo": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "nota": 8.54
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "data": "2026-12-14T20:00:00+00:00",
+      "resumo": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "nota": 8.46
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "data": "2026-12-14T19:38:11+00:00",
+      "resumo": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "nota": 8.45
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "data": "2026-12-15T18:00:00+00:00",
+      "resumo": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "nota": 8.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "data": "2026-12-15T15:00:00+00:00",
+      "resumo": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "nota": 8.26
+    },
+    {
+      "fonte": "Google",
+      "titulo": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "data": "2026-12-15T14:00:00+00:00",
+      "resumo": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "nota": 8.21
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Depois do Nubank, BTG Pactual também libera acesso de agentes",
+      "link": "https://tecnoblog.net/noticias/depois-do-nubank-btg-pactual-tambem-libera-acesso-de-agentes-de-ia/",
+      "data": "2026-12-15T13:34:10+00:00",
+      "resumo": "Integração permite consultar gastos e investimentos pelo ChatGPT, Claude e Grok, mas não autoriza pagamentos ou transferências. Depois do Nubank, BTG Pactual também libera acesso de agentes",
+      "nota": 8.2
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "data": "2026-12-15T12:41:58+00:00",
+      "resumo": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "nota": 8.16
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "data": "2026-12-14T12:00:00+00:00",
+      "resumo": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "nota": 8.13
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "data": "2026-12-14T00:00:00+00:00",
+      "resumo": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "nota": 7.63
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The New York Times reaches AI licensing deal with Google",
+      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "data": "2026-12-15T21:09:49+00:00",
+      "resumo": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+      "nota": 7.51
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "A new kind of cyberattack is targeting coding agents",
+      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "data": "2026-12-15T20:49:47+00:00",
+      "resumo": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+      "nota": 7.5
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI agents are running into a busywork problem",
+      "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "data": "2026-12-15T19:48:51+00:00",
+      "resumo": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "nota": 7.46
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
+      "link": "https://tecnoblog.net/noticias/gemini-repete-chatgpt-e-integra-agente-de-ia-para-trabalhar-sozinho/",
+      "data": "2026-12-14T19:58:40+00:00",
+      "resumo": "Novo agente de IA do Google reúne conversas e tarefas no mesmo chat. Integração permite que IA aja de forma autônoma em segundo plano. Gemini repete ChatGPT e integra agente de IA para trabalhar sozinho",
+      "nota": 7.46
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "AI is getting smarter — and better at hiding what it’s up to",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "data": "2026-12-15T19:00:00+00:00",
+      "resumo": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+      "nota": 7.42
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
+      "link": "https://tecnoblog.net/noticias/nubank-libera-chatgpt-claude-e-outros-agentes-de-ia-direto-na-conta/",
+      "data": "2026-12-14T17:43:48+00:00",
+      "resumo": "Novidade chega primeiro a parte dos clientes Croma e Ultravioleta. Compras preparadas por agentes de IA dependem de aprovação no app do banco. Nubank libera ChatGPT, Claude e outros agentes de IA direto na conta",
+      "nota": 7.37
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "link": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "data": "2026-12-14T17:00:57+00:00",
+      "resumo": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open stack to deliver real value in production — from transparent research copilots […]",
+      "nota": 7.34
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google’s new Gemini agent takes on Muse and Instinct",
+      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "data": "2026-12-14T17:00:00+00:00",
+      "resumo": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "nota": 7.34
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "data": "2026-12-15T16:46:04+00:00",
+      "resumo": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]",
+      "nota": 7.33
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Public’s new trading platform is built around AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "data": "2026-12-15T16:03:16+00:00",
+      "resumo": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+      "nota": 7.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "data": "2026-12-15T14:00:00+00:00",
+      "resumo": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "nota": 7.21
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT agora pode controlar o Mac por voz ou texto",
+      "link": "https://tecnoblog.net/noticias/chatgpt-agora-pode-controlar-o-mac-por-voz-ou-texto/",
+      "data": "2026-12-15T12:45:46+00:00",
+      "resumo": "Novo recurso Skydive move o cursor, clica e digita a partir de comandos de voz ou texto. Ferramenta já está disponível no Brasil para assinantes Pro. ChatGPT agora pode controlar o Mac por voz ou texto",
+      "nota": 7.16
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Claude now lets you create widgets on iOS and Android",
+      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "data": "2026-12-15T12:24:20+00:00",
+      "resumo": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "nota": 7.15
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "In 2026, AI entertainment was still too sloppy for its own good",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "data": "2026-12-15T12:00:00+00:00",
+      "resumo": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films or series created with the technology. But in 2026, a number of different studios and tech companies released projects that showcased what present-day AI is capable of onscreen. Though many of them were reminders of how […]",
+      "nota": 7.13
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "data": "2026-12-15T11:30:59+00:00",
+      "resumo": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device […]",
+      "nota": 7.11
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "data": "2026-12-15T08:24:23+00:00",
+      "resumo": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "nota": 6.98
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+      "link": "https://tecnoblog.net/noticias/astra-consegue-identificar-a-escrita-apenas-pelo-movimento-da-sua-mao/",
+      "data": "2026-12-16T02:28:57+00:00",
+      "resumo": "Usuários repercutem nova capacidade do modelo da OpenAI na internet. Versão foi anunciada no último dia 11 de dezembro. Astra consegue identificar a escrita apenas pelo movimento da sua mão",
+      "nota": 6.73
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "data": "2026-12-14T00:00:00+00:00",
+      "resumo": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "nota": 6.63
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How teams across MIXI build software with Codex",
+      "link": "https://openai.com/business/customer-stories/mixi-codex",
+      "data": "2026-12-14T00:00:00+00:00",
+      "resumo": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "nota": 6.63
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "data": "2026-12-15T23:48:41+00:00",
+      "resumo": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "nota": 6.62
+    }
+  ]
+}
