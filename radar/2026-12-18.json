@@ -1,0 +1,329 @@
+{
+  "gerado_em": "2026-12-18T08:53:03+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "OpenAI",
+      "titulo": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "data": "2026-12-17T00:00:00+00:00",
+      "resumo": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "nota": 10.63
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "data": "2026-12-17T18:53:08+00:00",
+      "resumo": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+      "nota": 10.42
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "data": "2026-12-17T17:00:00+00:00",
+      "resumo": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "nota": 10.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Introducing EmbeddingGemma for Biomedicine",
+      "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "data": "2026-12-17T17:00:00+00:00",
+      "resumo": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "nota": 9.34
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "data": "2026-12-17T17:00:00+00:00",
+      "resumo": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "nota": 9.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Advancing frontier cyber defense with Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "data": "2026-12-16T16:00:00+00:00",
+      "resumo": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "nota": 9.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "data": "2026-12-18T01:32:25+00:00",
+      "resumo": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "nota": 8.69
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "data": "2026-12-17T01:09:22+00:00",
+      "resumo": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "nota": 8.68
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "data": "2026-12-16T00:00:00+00:00",
+      "resumo": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "nota": 8.63
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Meta é alvo de denúncia no Brasil por impor atalhos do Muse no WhatsApp",
+      "link": "https://tecnoblog.net/noticias/meta-e-alvo-de-denuncia-no-brasil-por-impor-atalhos-do-muse-no-whatsapp/",
+      "data": "2026-12-17T20:39:54+00:00",
+      "resumo": "Organização CTRL+Z acionou a Senacon e pede opção para ocultar o agente no WhatsApp e Instagram. Meta é alvo de denúncia no Brasil por impor atalhos do Muse no WhatsApp",
+      "nota": 8.49
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "data": "2026-12-17T18:29:37+00:00",
+      "resumo": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "nota": 8.4
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "data": "2026-12-15T18:00:00+00:00",
+      "resumo": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "nota": 8.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "A more helpful creative agent in Google Flow",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "data": "2026-12-15T18:00:00+00:00",
+      "resumo": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "nota": 8.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "data": "2026-12-17T18:00:08+00:00",
+      "resumo": "Claude can also now live translate a conversation with another person",
+      "nota": 8.38
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "data": "2026-12-17T17:00:00+00:00",
+      "resumo": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "nota": 8.34
+    },
+    {
+      "fonte": "NVIDIA",
+      "titulo": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "data": "2026-12-17T17:00:35+00:00",
+      "resumo": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]",
+      "nota": 8.34
+    },
+    {
+      "fonte": "Google",
+      "titulo": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "data": "2026-12-17T14:00:00+00:00",
+      "resumo": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "nota": 8.21
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "How Higgsfield built a fast-growing business around AI video",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "data": "2026-12-17T04:53:24+00:00",
+      "resumo": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "nota": 7.83
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "data": "2026-12-17T00:21:58+00:00",
+      "resumo": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "nota": 7.65
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Meta libera modo de voz do Muse para brasileiros",
+      "link": "https://tecnoblog.net/noticias/meta-libera-modo-de-voz-do-muse-para-brasileiros/",
+      "data": "2026-12-16T19:14:02+00:00",
+      "resumo": "Conversa em tempo real permite fazer pedidos ao agente de IA enquanto ele executa tarefas em segundo plano. Liberação é gradual e deve ser concluída nesta quinta-feira (17). Meta libera modo de voz do Muse para brasileiros",
+      "nota": 7.43
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "data": "2026-12-17T18:12:25+00:00",
+      "resumo": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
+      "nota": 7.39
+    },
+    {
+      "fonte": "Google",
+      "titulo": "How Gemini 4 is helping scientists accelerate their research",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "data": "2026-12-15T17:30:00+00:00",
+      "resumo": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "nota": 7.36
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+      "link": "https://tecnoblog.net/noticias/claro-no-muse-agente-de-ia-marca-tecnico-e-ajuda-no-roaming/",
+      "data": "2026-12-17T17:30:24+00:00",
+      "resumo": "Liberação é gradual e começa nesta quinta-feira. Rival Vivo apostou em outro caminho e está no ChatGPT desde setembro. Claro entra no Muse: agente de IA já marca técnico e ativa roaming",
+      "nota": 7.36
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI thinks AI agents need to get simpler",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "data": "2026-12-16T16:33:19+00:00",
+      "resumo": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "nota": 7.32
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT causa revolta entre usuários após mudança",
+      "link": "https://tecnoblog.net/noticias/pto-com-a-openai-assinantes-se-revoltam-com-chatgpt-apos-mudanca/",
+      "data": "2026-12-17T15:14:56+00:00",
+      "resumo": "Chats mais avançados passam a dividir cota com o Codex, ferramenta de programação da empresa. Em novembro, a OpenAI já previa que assinantes mais intensivos seriam impactados. ChatGPT causa revolta entre usuários após mudança",
+      "nota": 7.27
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "data": "2026-12-17T13:30:00+00:00",
+      "resumo": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+      "nota": 7.19
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "data": "2026-12-17T09:40:09+00:00",
+      "resumo": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "nota": 7.03
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "data": "2026-12-18T02:01:55+00:00",
+      "resumo": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "nota": 6.71
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "data": "2026-12-16T00:00:00+00:00",
+      "resumo": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "nota": 6.63
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "data": "2026-12-17T21:45:45+00:00",
+      "resumo": "OpenAI canceled plans to unveil the gadget this year.",
+      "nota": 6.54
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "data": "2026-12-17T18:09:35+00:00",
+      "resumo": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "nota": 6.39
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Google lança IA de cibersegurança com acesso restrito",
+      "link": "https://tecnoblog.net/noticias/google-lanca-ia-de-ciberseguranca-com-acesso-restrito/",
+      "data": "2026-12-16T18:12:52+00:00",
+      "resumo": "Gemini Titanium ajudou pesquisadores a identificar mais de 100 falhas desconhecidas em 48 horas, segundo a empresa. Google lança IA de cibersegurança com acesso restrito",
+      "nota": 6.39
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
+      "data": "2026-12-15T18:00:00+00:00",
+      "resumo": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "nota": 6.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "data": "2026-12-17T17:42:57+00:00",
+      "resumo": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "nota": 6.37
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "data": "2026-12-17T15:21:16+00:00",
+      "resumo": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "nota": 6.27
+    },
+    {
+      "fonte": "Google",
+      "titulo": "How scientists really use AI, according to new data",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "data": "2026-12-15T15:00:00+00:00",
+      "resumo": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "nota": 6.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "data": "2026-12-17T15:00:00+00:00",
+      "resumo": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+      "nota": 6.25
+    },
+    {
+      "fonte": "Google",
+      "titulo": "3 things we learned from 60 million AI interactions",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "data": "2026-12-15T14:00:00+00:00",
+      "resumo": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "nota": 6.21
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "data": "2026-12-16T13:30:00+00:00",
+      "resumo": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+      "nota": 6.19
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Making data security an advantage in the AI era",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "data": "2026-12-16T13:00:00+00:00",
+      "resumo": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "nota": 6.17
+    }
+  ]
+}
