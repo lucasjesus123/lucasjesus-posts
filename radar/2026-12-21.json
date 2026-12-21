@@ -1,0 +1,224 @@
+{
+  "gerado_em": "2026-12-21T08:52:54+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "data": "2026-12-21T02:03:04+00:00",
+      "resumo": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "nota": 8.72
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "data": "2026-12-18T23:04:08+00:00",
+      "resumo": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "nota": 8.59
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "data": "2026-12-18T11:30:00+00:00",
+      "resumo": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "nota": 8.11
+    },
+    {
+      "fonte": "Google",
+      "titulo": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "data": "2026-12-18T16:00:00+00:00",
+      "resumo": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "nota": 7.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "data": "2026-12-18T16:00:00+00:00",
+      "resumo": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "nota": 7.3
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "data": "2026-12-19T15:00:00+00:00",
+      "resumo": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "nota": 7.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "data": "2026-12-19T14:00:00+00:00",
+      "resumo": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "nota": 7.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "data": "2026-12-18T13:00:03+00:00",
+      "resumo": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+      "nota": 7.17
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "data": "2026-12-20T11:59:15+00:00",
+      "resumo": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "nota": 7.13
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "data": "2026-12-21T01:00:00+00:00",
+      "resumo": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "nota": 6.67
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "data": "2026-12-18T22:19:44+00:00",
+      "resumo": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "nota": 6.56
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "data": "2026-12-20T21:48:42+00:00",
+      "resumo": "\"If it replaces human creativity, then there's a problem.\"",
+      "nota": 6.54
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "data": "2026-12-18T20:48:26+00:00",
+      "resumo": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "nota": 6.5
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "data": "2026-12-19T20:05:57+00:00",
+      "resumo": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "nota": 6.47
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+      "link": "https://tecnoblog.net/noticias/gemini-helium-google-troca-modelo-de-ia-padrao-apos-apenas-cinco-semanas/",
+      "data": "2026-12-18T18:59:33+00:00",
+      "resumo": "Sucessor do Hydrogen consome menos tokens, com avanços em programação, raciocínio e execução de tarefas por agentes. Gemini Helium: Google troca modelo de IA padrão após apenas cinco semanas",
+      "nota": 6.42
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "data": "2026-12-20T17:26:34+00:00",
+      "resumo": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "nota": 6.36
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "data": "2026-12-20T16:10:00+00:00",
+      "resumo": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "nota": 6.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "data": "2026-12-19T20:43:28+00:00",
+      "resumo": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "nota": 5.49
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+      "link": "https://tecnoblog.net/noticias/brasileiros-querem-tirar-o-muse-do-whatsapp-mas-a-meta-nao-deixa/",
+      "data": "2026-12-18T19:30:00+00:00",
+      "resumo": "Ícone do agente de IA Muse aparece até para quem nunca ativou o recurso. Busca pelo assunto disparou mais de 5.000%. As pessoas querem muito tirar este bonequinho do WhatsApp, mas a Meta não deixa",
+      "nota": 5.44
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT chega ao Apple Watch para disputar com a Siri",
+      "link": "https://tecnoblog.net/noticias/chatgpt-chega-ao-apple-watch-para-disputar-com-a-siri/",
+      "data": "2026-12-18T18:06:25+00:00",
+      "resumo": "Agentes Dots agora podem ser acionados no Apple Watch e acessar apps nativos, como Casa, Lembretes e Contatos. ChatGPT chega ao Apple Watch para disputar com a Siri",
+      "nota": 5.38
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "data": "2026-12-19T13:00:00+00:00",
+      "resumo": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "nota": 5.17
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "data": "2026-12-18T23:43:27+00:00",
+      "resumo": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "nota": 4.62
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "data": "2026-12-18T22:37:33+00:00",
+      "resumo": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "nota": 4.57
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "data": "2026-12-18T21:59:31+00:00",
+      "resumo": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "nota": 4.55
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "data": "2026-12-18T17:00:22+00:00",
+      "resumo": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
+      "nota": 4.34
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "link": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "data": "2026-12-18T16:33:45+00:00",
+      "resumo": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
+      "nota": 3.32
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "IA na matemática é eleita descoberta científica do ano",
+      "link": "https://tecnoblog.net/noticias/ia-na-matematica-e-eleita-descoberta-cientifica-do-ano/",
+      "data": "2026-12-18T15:08:27+00:00",
+      "resumo": "Revista Science destacou o uso da tecnologia para resolver problemas matemáticos que resistiam há séculos. IA na matemática é eleita descoberta científica do ano",
+      "nota": 2.26
+    }
+  ]
+}
