@@ -1,0 +1,328 @@
+{
+  "gerado_em": "2026-12-22T08:53:05+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "OpenAI",
+      "titulo": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "data": "2026-12-21T00:00:00+00:00",
+      "resumo": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "nota": 10.63
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "data": "2026-12-21T19:00:00+00:00",
+      "resumo": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than […]",
+      "nota": 10.42
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "data": "2026-12-21T18:05:35+00:00",
+      "resumo": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "nota": 10.38
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "data": "2026-12-21T06:00:00+00:00",
+      "resumo": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "nota": 9.88
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "data": "2026-12-21T05:44:00+00:00",
+      "resumo": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "nota": 9.87
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "data": "2026-12-21T21:35:40+00:00",
+      "resumo": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "nota": 9.53
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "data": "2026-12-21T19:30:00+00:00",
+      "resumo": "Pricing will remain the same for both models.",
+      "nota": 9.44
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "data": "2026-12-21T19:26:41+00:00",
+      "resumo": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "nota": 9.44
+    },
+    {
+      "fonte": "Google",
+      "titulo": "70 of our most helpful tips and prompts of 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "data": "2026-12-21T16:00:00+00:00",
+      "resumo": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "nota": 9.3
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "data": "2026-12-21T14:00:00+00:00",
+      "resumo": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "nota": 9.21
+    },
+    {
+      "fonte": "OpenAI",
+      "titulo": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "data": "2026-12-21T00:00:00+00:00",
+      "resumo": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "nota": 8.63
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "data": "2026-12-21T17:42:29+00:00",
+      "resumo": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "nota": 8.37
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "data": "2026-12-21T16:42:11+00:00",
+      "resumo": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "nota": 8.33
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT repete Gemini e ganha vídeo no modo Live",
+      "link": "https://tecnoblog.net/noticias/chatgpt-repete-gemini-e-ganha-video-no-modo-live/",
+      "data": "2026-12-21T16:51:56+00:00",
+      "resumo": "Novo modelo acompanha a câmera ou a tela do celular enquanto ouve e responde. ChatGPT repete Gemini e ganha vídeo no modo Live",
+      "nota": 8.33
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "data": "2026-12-21T14:34:10+00:00",
+      "resumo": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "nota": 8.24
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "data": "2026-12-21T02:03:04+00:00",
+      "resumo": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+      "nota": 7.72
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "OpenAI encerra testes após IAs casarem e criarem uma “filha”",
+      "link": "https://tecnoblog.net/noticias/openai-encerra-testes-apos-ias-casarem-e-criarem-uma-filha/",
+      "data": "2026-12-21T15:08:38+00:00",
+      "resumo": "Agentes passaram a priorizar objetivos próprios durante uma tarefa de otimização de chips. OpenAI encerra testes após IAs casarem e criarem uma “filha”",
+      "nota": 7.26
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "data": "2026-12-21T14:52:36+00:00",
+      "resumo": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "nota": 7.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "data": "2026-12-21T14:00:00+00:00",
+      "resumo": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which […]",
+      "nota": 7.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "data": "2026-12-21T12:00:00+00:00",
+      "resumo": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips […]",
+      "nota": 7.13
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Ar-condicionado Samsung de 12.000 BTUs está mais barato no Mercado Livre",
+      "link": "https://tecnoblog.net/achados/ar-condicionado-samsung-de-12-000-btus-esta-mais-barato-no-mercado-livre/",
+      "data": "2026-12-21T23:12:14+00:00",
+      "resumo": "Ar-Condicionado Split Samsung WindFree AI Pro 12.000 BTUs Frio traz conforto térmico, integração com rotinas e monitoramento energético; preço cai 12% em oferta Ar-condicionado Samsung de 12.000 BTUs está mais barato no Mercado Livre",
+      "nota": 6.6
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Nvidia scandal propels Congress to crack down on chip exports",
+      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "data": "2026-12-21T23:05:26+00:00",
+      "resumo": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+      "nota": 6.59
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "data": "2026-12-21T21:55:48+00:00",
+      "resumo": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "nota": 6.54
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "data": "2026-12-21T20:14:47+00:00",
+      "resumo": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "nota": 6.47
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "data": "2026-12-21T18:13:37+00:00",
+      "resumo": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "nota": 6.39
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+      "link": "https://tecnoblog.net/noticias/amazon-amplia-acesso-a-alexa-no-brasil-e-libera-ia-para-mais-usuarios/",
+      "data": "2026-12-21T16:39:21+00:00",
+      "resumo": "A Amazon passou a liberar a assistente com IA para mais clientes que já usam a Alexa, sem custo durante o Acesso Antecipado. Quem preferir pode voltar à versão original com um comando de voz. Amazon amplia acesso à Alexa+ no Brasil e libera IA para mais usuários",
+      "nota": 6.32
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "data": "2026-12-21T15:00:00+00:00",
+      "resumo": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on the show, and our guest today, Nilay Patel, the […]",
+      "nota": 6.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The year AI got better, and the backlash got worse",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "data": "2026-12-19T15:00:00+00:00",
+      "resumo": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "nota": 6.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Of course AI can’t make GTA VI",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "data": "2026-12-19T14:00:00+00:00",
+      "resumo": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "nota": 6.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "data": "2026-12-20T11:59:15+00:00",
+      "resumo": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "nota": 6.13
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "data": "2026-12-21T01:00:00+00:00",
+      "resumo": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "nota": 5.67
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "data": "2026-12-20T21:48:42+00:00",
+      "resumo": "\"If it replaces human creativity, then there's a problem.\"",
+      "nota": 5.54
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "data": "2026-12-19T20:05:57+00:00",
+      "resumo": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "nota": 5.47
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Epic Games proíbe treinamento de IA com seus jogos",
+      "link": "https://tecnoblog.net/noticias/epic-games-proibe-treinamento-de-ia-com-seus-jogos/",
+      "data": "2026-12-21T17:56:17+00:00",
+      "resumo": "Novos termos de serviço restringem o uso de códigos, imagens, músicas e conteúdos de jogos como Fortnite, Rocket League e Fall Guys. Epic Games proíbe treinamento de IA com seus jogos",
+      "nota": 5.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "data": "2026-12-20T17:26:34+00:00",
+      "resumo": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "nota": 5.36
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "data": "2026-12-20T16:10:00+00:00",
+      "resumo": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "nota": 5.3
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "When AI can outthink us, what still makes humans special?",
+      "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "data": "2026-12-21T21:08:03+00:00",
+      "resumo": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "nota": 4.51
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "data": "2026-12-19T20:43:28+00:00",
+      "resumo": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "nota": 4.49
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Muse vai compartilhar seus interesses com Instagram e Facebook",
+      "link": "https://tecnoblog.net/noticias/muse-vai-compartilhar-seus-interesses-com-instagram-e-facebook/",
+      "data": "2026-12-21T13:23:09+00:00",
+      "resumo": "Novo conector usa interesses identificados pela IA para personalizar anúncios nas redes da Meta. Recurso poderá ser desativado nas configurações. Muse vai compartilhar seus interesses com Instagram e Facebook",
+      "nota": 4.19
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Our favorite Installer things of 2026",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "data": "2026-12-19T13:00:00+00:00",
+      "resumo": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "nota": 4.17
+    }
+  ]
+}
