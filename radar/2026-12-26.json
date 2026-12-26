@@ -1,0 +1,232 @@
+{
+  "gerado_em": "2026-12-26T08:52:42+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "TechCrunch",
+      "titulo": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "data": "2026-12-24T22:32:42+00:00",
+      "resumo": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "nota": 8.57
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Claude is refusing to do a ton of math now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "data": "2026-12-23T15:13:22+00:00",
+      "resumo": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+      "nota": 8.26
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "data": "2026-12-24T10:50:37+00:00",
+      "resumo": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "nota": 8.08
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "data": "2026-12-24T18:00:00+00:00",
+      "resumo": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "nota": 7.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "data": "2026-12-24T15:00:00+00:00",
+      "resumo": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "nota": 7.26
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "data": "2026-12-24T10:00:00+00:00",
+      "resumo": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "nota": 7.05
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "data": "2026-12-25T23:25:29+00:00",
+      "resumo": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "nota": 6.61
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "data": "2026-12-23T18:51:10+00:00",
+      "resumo": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "nota": 6.42
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "data": "2026-12-23T17:00:00+00:00",
+      "resumo": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "nota": 6.34
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "data": "2026-12-23T16:07:21+00:00",
+      "resumo": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+      "nota": 6.3
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "data": "2026-12-24T13:08:03+00:00",
+      "resumo": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "nota": 6.18
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "data": "2026-12-23T22:19:38+00:00",
+      "resumo": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "nota": 5.56
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "data": "2026-12-24T16:01:28+00:00",
+      "resumo": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "nota": 5.3
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Claude copia ChatGPT e agora salva senhas de sites",
+      "link": "https://tecnoblog.net/noticias/claude-copia-chatgpt-e-agora-salva-senhas-de-sites/",
+      "data": "2026-12-23T14:28:06+00:00",
+      "resumo": "Usuários podem escolher em quais sites a IA terá permissão para fazer login automaticamente. Recurso estreia nos EUA. Claude copia ChatGPT e agora salva senhas de sites",
+      "nota": 5.23
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+      "data": "2026-12-25T13:09:00+00:00",
+      "resumo": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "nota": 5.18
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+      "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
+      "data": "2026-12-25T12:51:48+00:00",
+      "resumo": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood. IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+      "nota": 5.17
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "data": "2026-12-23T18:12:10+00:00",
+      "resumo": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "nota": 4.39
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "data": "2026-12-23T16:43:29+00:00",
+      "resumo": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "nota": 4.33
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "link": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
+      "data": "2026-12-24T15:50:35+00:00",
+      "resumo": "Midea AI Ecomaster está 17% mais barato em oferta no Magazine Luiza. Modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "nota": 4.29
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+      "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
+      "data": "2026-12-24T14:50:31+00:00",
+      "resumo": "Midea e Samsung prometem até 30% de economia de energia com a tecnologia. Entenda o que ela faz e o que significam os botões do controle. Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+      "nota": 4.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Friend’s AI pendant is now $999 per month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "data": "2026-12-23T14:03:21+00:00",
+      "resumo": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+      "nota": 4.22
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
+      "link": "https://tecnoblog.net/achados/custo-beneficio-soundbar-lg-de-300-w-com-ia-tem-melhor-preco-no-meli/",
+      "data": "2026-12-23T21:33:33+00:00",
+      "resumo": "Soundbar LG S40T com potência de 300W RS, modos Jogo e Cinema e inteligência artificial integrada está com 34% OFF no Mercado Livre Custo-benefício: Soundbar LG de 300 W com IA tem melhor preço no Meli",
+      "nota": 3.53
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Governo lança plataforma gratuita para encontrar editais de pesquisa",
+      "link": "https://tecnoblog.net/noticias/governo-lanca-plataforma-gratuita-para-encontrar-editais-de-pesquisa/",
+      "data": "2026-12-23T18:36:35+00:00",
+      "resumo": "Ferramenta usa IA para cruzar o perfil acadêmico de pesquisadores com chamadas de financiamento. Governo lança plataforma gratuita para encontrar editais de pesquisa",
+      "nota": 3.41
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Smart TV Samsung OLED 55” de 120 Hz registra 32% OFF no Magazine Luiza",
+      "link": "https://tecnoblog.net/achados/smart-tv-samsung-oled-55-de-120-hz-registra-32-off-no-magazine-luiza/",
+      "data": "2026-12-23T15:08:16+00:00",
+      "resumo": "Samsung Vision AI OLED S85H de 55\" une experiência gamer 4K a recursos de IA e preto perfeito; smart TV fica 32% abaixo do preço original em oferta no Pix Smart TV Samsung OLED 55” de 120 Hz registra 32% OFF no Magazine Luiza",
+      "nota": 3.26
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "49% OFF: Galaxy Watch 9 LTE (44 mm) tem melhor preço já visto no Magalu",
+      "link": "https://tecnoblog.net/achados/49-off-galaxy-watch-9-lte-44-mm-tem-melhor-preco-ja-visto-no-magalu/",
+      "data": "2026-12-23T13:42:14+00:00",
+      "resumo": "Galaxy Watch 9 LTE (44 mm) com chip Snapdragon e novos recursos de IA atinge o menor preço que já publicamos, com desconto de 49% no Pix com cupom 49% OFF: Galaxy Watch 9 LTE (44 mm) tem melhor preço já visto no Magalu",
+      "nota": 3.2
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "data": "2026-12-23T18:30:32+00:00",
+      "resumo": "Without good prompts, AI writes too many words too quickly.",
+      "nota": 2.4
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Sony pode usar IA para antecipar comandos no PlayStation",
+      "link": "https://tecnoblog.net/noticias/sony-pode-usar-ia-para-antecipar-comandos-no-playstation/",
+      "data": "2026-12-23T17:56:29+00:00",
+      "resumo": "Pedido de patente descreve controle capaz de enviar comandos ao console antes de o jogador terminar de apertar um botão. Ideia seria reduzir o tempo de resposta. Sony pode usar IA para antecipar comandos no PlayStation",
+      "nota": 2.38
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "US AI regulations, from principles to (a lack of) actions",
+      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "data": "2026-12-23T16:01:07+00:00",
+      "resumo": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
+      "nota": 2.3
+    }
+  ]
+}
