@@ -1,0 +1,120 @@
+{
+  "gerado_em": "2026-12-27T08:52:42+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "TechCrunch",
+      "titulo": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "data": "2026-12-24T22:32:42+00:00",
+      "resumo": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "nota": 7.57
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "data": "2026-12-24T10:50:37+00:00",
+      "resumo": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]",
+      "nota": 7.08
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "data": "2026-12-26T21:30:32+00:00",
+      "resumo": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "nota": 6.53
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "data": "2026-12-26T18:25:12+00:00",
+      "resumo": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "nota": 6.4
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "data": "2026-12-24T18:00:00+00:00",
+      "resumo": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+      "nota": 6.38
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Popular to-do app Things now works with ChatGPT and Claude",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "data": "2026-12-24T15:00:00+00:00",
+      "resumo": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "nota": 6.26
+    },
+    {
+      "fonte": "MIT Technology Review",
+      "titulo": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "data": "2026-12-24T10:00:00+00:00",
+      "resumo": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "nota": 6.05
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "data": "2026-12-25T23:25:29+00:00",
+      "resumo": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "nota": 5.61
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "data": "2026-12-24T13:08:03+00:00",
+      "resumo": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+      "nota": 5.18
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Why tech made us feel insane this year",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "data": "2026-12-24T16:01:28+00:00",
+      "resumo": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "nota": 4.3
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+      "data": "2026-12-25T13:09:00+00:00",
+      "resumo": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "nota": 4.18
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+      "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
+      "data": "2026-12-25T12:51:48+00:00",
+      "resumo": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood. IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+      "nota": 4.17
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "link": "https://tecnoblog.net/achados/ar-condicionado-midea-de-9-000-btus-entra-em-oferta-para-o-verao/",
+      "data": "2026-12-24T15:50:35+00:00",
+      "resumo": "Midea AI Ecomaster está 17% mais barato em oferta no Magazine Luiza. Modelo utiliza tecnologia Inverter e inteligência artificial integrada em diversas funções presentes Ar-condicionado Midea de 9.000 BTUs entra em oferta para o verão",
+      "nota": 3.29
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+      "link": "https://tecnoblog.net/noticias/ar-condicionado-com-ia-ja-e-mais-buscado-que-modelo-com-alexa/",
+      "data": "2026-12-24T14:50:31+00:00",
+      "resumo": "Midea e Samsung prometem até 30% de economia de energia com a tecnologia. Entenda o que ela faz e o que significam os botões do controle. Ar-condicionado com IA já é mais buscado que modelo com Alexa",
+      "nota": 3.25
+    }
+  ]
+}
