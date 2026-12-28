@@ -1,0 +1,65 @@
+{
+  "gerado_em": "2026-12-28T08:52:43+00:00",
+  "falhas": [
+    "Google DeepMind: not well-formed (invalid token): line 1, column 0",
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "data": "2026-12-27T19:32:22+00:00",
+      "resumo": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "nota": 8.44
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "data": "2026-12-27T17:00:00+00:00",
+      "resumo": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "nota": 6.34
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "data": "2026-12-26T21:30:32+00:00",
+      "resumo": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "nota": 5.53
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "data": "2026-12-26T18:25:12+00:00",
+      "resumo": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "nota": 5.4
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "data": "2026-12-25T23:25:29+00:00",
+      "resumo": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "nota": 4.61
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "link": "https://tecnoblog.net/noticias/paises-baixos-proibem-venda-de-oculos-inteligentes-da-meta/",
+      "data": "2026-12-25T13:09:00+00:00",
+      "resumo": "Decisão judicial aponta falhas nos mecanismos de privacidade e impede a Meta de usar gravações de moradores do país para treinar modelos de IA. Países Baixos proíbem venda de óculos inteligentes da Meta",
+      "nota": 3.18
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+      "link": "https://tecnoblog.net/noticias/ia-e-o-ozempic-dos-videogames-diz-criador-de-gears-of-war/",
+      "data": "2026-12-25T12:51:48+00:00",
+      "resumo": "Desenvolvedor compara o uso da tecnologia às canetinhas emagrecedoras usadas ‘no sigilo’ por famosos de Hollywood. IA é o “Ozempic” dos videogames, diz criador de Gears of War",
+      "nota": 3.17
+    }
+  ]
+}
