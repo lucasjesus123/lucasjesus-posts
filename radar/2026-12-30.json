@@ -1,0 +1,240 @@
+{
+  "gerado_em": "2026-12-30T08:53:04+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "Google",
+      "titulo": "60 of our biggest announcements in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "data": "2026-12-29T15:00:00+00:00",
+      "resumo": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "nota": 10.25
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+      "link": "https://tecnoblog.net/noticias/laboratorios-da-china-adotam-no-claude-e-se-posicionam-contra-anthropic/",
+      "data": "2026-12-29T23:07:46+00:00",
+      "resumo": "Desenvolvedores de IA no país optam por limitar acesso de modelos proprietários à tecnologia da empresa estadunidense. Laboratórios da China adotam “No Claude” e se posicionam contra Anthropic",
+      "nota": 8.59
+    },
+    {
+      "fonte": "Google",
+      "titulo": "The latest AI news we announced in December 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "data": "2026-12-29T15:00:00+00:00",
+      "resumo": "Here are Google’s latest AI updates from December 2026",
+      "nota": 8.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic removes Claude feature that silently scanned your devices",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "data": "2026-12-29T11:11:29+00:00",
+      "resumo": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "nota": 8.1
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "data": "2026-12-28T20:33:01+00:00",
+      "resumo": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "nota": 7.49
+    },
+    {
+      "fonte": "Google",
+      "titulo": "6 ways to stick to your 2027 resolutions with Search",
+      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "data": "2026-12-28T16:00:00+00:00",
+      "resumo": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "nota": 7.3
+    },
+    {
+      "fonte": "Google DeepMind",
+      "titulo": "Dedicated cryptanalysis safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "data": "2026-12-27T14:50:31+00:00",
+      "resumo": "",
+      "nota": 7.25
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "PlayStation has been training AI on your personal data for months",
+      "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "data": "2026-12-29T13:57:14+00:00",
+      "resumo": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
+      "nota": 7.21
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Claude’s office suite is a logical step toward workplace slopification",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "data": "2026-12-29T13:00:00+00:00",
+      "resumo": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+      "nota": 7.17
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "data": "2026-12-30T00:02:26+00:00",
+      "resumo": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "nota": 6.63
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "data": "2026-12-29T23:23:56+00:00",
+      "resumo": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "nota": 6.6
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "data": "2026-12-29T22:44:41+00:00",
+      "resumo": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+      "nota": 6.58
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Can a word-guessing game keep AI under control?",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "data": "2026-12-28T21:27:00+00:00",
+      "resumo": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "nota": 6.52
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "data": "2026-12-27T19:32:22+00:00",
+      "resumo": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "nota": 6.44
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "data": "2026-12-29T16:05:00+00:00",
+      "resumo": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "nota": 6.3
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI will get cheaper to use, and pricier to build, in 2027",
+      "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "data": "2026-12-29T15:45:00+00:00",
+      "resumo": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "nota": 6.29
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "A guide to Congress’ big plans for Big Tech",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "data": "2026-12-29T13:00:00+00:00",
+      "resumo": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
+      "nota": 6.17
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The year AI broke our faith in the written world",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "data": "2026-12-28T12:30:00+00:00",
+      "resumo": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+      "nota": 6.15
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "data": "2026-12-28T22:30:28+00:00",
+      "resumo": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "nota": 5.57
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+      "link": "https://tecnoblog.net/noticias/arte-com-ia-e-onda-de-calor-afinal-o-que-uma-coisa-tem-a-ver-com-a-outra/",
+      "data": "2026-12-29T19:27:48+00:00",
+      "resumo": "Popularização da inteligência artificial aumenta demanda por processamento. Brasil tem 535 data centers em operação. Arte com IA e onda de calor: afinal, o que uma coisa tem a ver com a outra?",
+      "nota": 5.44
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+      "link": "https://tecnoblog.net/noticias/chatgpt-permite-testar-apps-para-iphone-sem-precisar-de-um-mac/",
+      "data": "2026-12-29T15:19:32+00:00",
+      "resumo": "Codex Cloud passa a oferecer prévias interativas de aplicativos para iPhone e iPad. ChatGPT permite testar apps para iPhone sem precisar de um Mac",
+      "nota": 5.27
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "VibePhoto: Microsoft refez galeria do Windows com IA",
+      "link": "https://tecnoblog.net/noticias/vibephoto-microsoft-refez-galeria-do-windows-com-ia/",
+      "data": "2026-12-28T15:28:28+00:00",
+      "resumo": "Agentes de IA escreveram a maior parte da nova interface do aplicativo Fotos. VibePhoto: Microsoft refez galeria do Windows com IA",
+      "nota": 5.27
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "data": "2026-12-28T15:13:10+00:00",
+      "resumo": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+      "nota": 5.26
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Claude fazia varreduras secretas no PC dos usuários",
+      "link": "https://tecnoblog.net/noticias/claude-fazia-varreduras-secretas-no-pc-dos-usuarios/",
+      "data": "2026-12-28T14:35:27+00:00",
+      "resumo": "Módulo oculto coletava dados de hardware e segurança sem aviso. Anthropic diz que recurso servia para combater a revenda de acesso à IA. Claude fazia varreduras secretas no PC dos usuários",
+      "nota": 5.24
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Fone que grava e transcreve conversas com IA é homologado no Brasil",
+      "link": "https://tecnoblog.net/noticias/fone-que-grava-e-transcreve-conversas-com-ia-e-homologado-no-brasil/",
+      "data": "2026-12-29T14:10:24+00:00",
+      "resumo": "Nothing Ear (Note) consegue gravar reuniões mesmo sem o celular por perto. Fone que grava e transcreve conversas com IA é homologado no Brasil",
+      "nota": 5.22
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "I’m ready to hand my inbox over to AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "data": "2026-12-28T13:00:00+00:00",
+      "resumo": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+      "nota": 5.17
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The AI race to where?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "data": "2026-12-28T12:00:00+00:00",
+      "resumo": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+      "nota": 5.13
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "data": "2026-12-27T17:00:00+00:00",
+      "resumo": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "nota": 4.34
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "2026 was the year that AI changed security forever",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "data": "2026-12-28T13:00:38+00:00",
+      "resumo": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "nota": 3.17
+    }
+  ]
+}
