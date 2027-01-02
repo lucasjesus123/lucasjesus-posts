@@ -1,0 +1,176 @@
+{
+  "gerado_em": "2027-01-02T08:52:51+00:00",
+  "falhas": [
+    "Microsoft: HTTP Error 410: Gone"
+  ],
+  "noticias": [
+    {
+      "fonte": "The Verge",
+      "titulo": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "data": "2027-01-01T16:56:47+00:00",
+      "resumo": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "nota": 9.34
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "data": "2027-01-01T21:08:31+00:00",
+      "resumo": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "nota": 7.51
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "data": "2026-12-31T18:30:00+00:00",
+      "resumo": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "nota": 7.4
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "data": "2026-12-30T14:28:47+00:00",
+      "resumo": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "nota": 7.23
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Meet the new tech laws of 2027",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "data": "2027-01-01T13:00:00+00:00",
+      "resumo": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "nota": 7.17
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+      "link": "https://tecnoblog.net/noticias/ia-em-2026-modelos-poderosos-agentes-autonomos-e-muita-polemica/",
+      "data": "2026-12-30T15:09:22+00:00",
+      "resumo": "Claude Mythos, casamento entre agentes e crise na Nvidia marcaram um ano de avanços e controvérsias no setor. IA em 2026: modelos poderosos, agentes autônomos e muita polêmica",
+      "nota": 6.26
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "data": "2026-12-30T11:00:48+00:00",
+      "resumo": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+      "nota": 6.09
+    },
+    {
+      "fonte": "Hugging Face",
+      "titulo": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "link": "https://huggingface.co/blog/agentic-resource-discovery",
+      "data": "2026-12-31T00:00:00+00:00",
+      "resumo": "",
+      "nota": 5.63
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "AI is coming up with math that even experts find strange",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "data": "2026-12-31T19:27:58+00:00",
+      "resumo": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "nota": 5.44
+    },
+    {
+      "fonte": "TechCrunch",
+      "titulo": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "data": "2026-12-30T15:27:00+00:00",
+      "resumo": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "nota": 5.27
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "data": "2026-12-30T13:00:00+00:00",
+      "resumo": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "nota": 5.17
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Anthropic admite que Claude também coletava dados de celulares",
+      "link": "https://tecnoblog.net/noticias/anthropic-admite-que-claude-tambem-coletava-dados-de-celulares/",
+      "data": "2026-12-30T12:16:45+00:00",
+      "resumo": "Empresa diz que interrompeu a coleta de informações em dispositivos Android e iOS. Código responsável pelas verificações ainda será removido dos apps. Anthropic admite que Claude também coletava dados de celulares",
+      "nota": 5.14
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "2026’s biggest power play",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "data": "2026-12-31T12:00:00+00:00",
+      "resumo": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]",
+      "nota": 5.13
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Surpresa natalina: hacker invade Google e rouba código do Gemini",
+      "link": "https://tecnoblog.net/noticias/surpresa-natalina-hacker-invade-google-e-rouba-codigo-do-gemini/",
+      "data": "2026-12-30T11:50:50+00:00",
+      "resumo": "Ataque atingiu dois modelos de IA em um ambiente de testes na nuvem. Empresa diz que não há indícios de acesso a dados de usuários. Surpresa natalina: hacker invade Google e rouba código do Gemini",
+      "nota": 5.12
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Grok teria sido treinado indevidamente com IA da Anthropic",
+      "link": "https://tecnoblog.net/noticias/grok-teria-sido-treinado-indevidamente-com-ia-da-anthropic/",
+      "data": "2026-12-31T05:58:59+00:00",
+      "resumo": "Empresa de Elon Musk teria contornado bloqueios da Anthropic por mais de um ano. Grok teria sido treinado indevidamente com IA da Anthropic",
+      "nota": 4.88
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "48% OFF: Galaxy Buds 3 FE com áudio 360 estão mais baratos na Amazon",
+      "link": "https://tecnoblog.net/achados/48-off-galaxy-buds-3-fe-com-audio-360-estao-mais-baratos-na-amazon/",
+      "data": "2026-12-31T13:24:09+00:00",
+      "resumo": "Galaxy Buds 3 FE têm ANC, bateria de longa duração e suporte ao Galaxy AI; fones de ouvido da Samsung ficam quase abaixo da metade do preço em oferta no Pix 48% OFF: Galaxy Buds 3 FE com áudio 360 estão mais baratos na Amazon",
+      "nota": 4.19
+    },
+    {
+      "fonte": "The Verge",
+      "titulo": "The year AI hacked it all",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "data": "2026-12-30T12:00:00+00:00",
+      "resumo": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "nota": 4.13
+    },
+    {
+      "fonte": "Ars Technica",
+      "titulo": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "data": "2027-01-01T12:00:59+00:00",
+      "resumo": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "nota": 4.13
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Histórico: Smart TV LG QNED com Mini LED 85” atinge 47% OFF",
+      "link": "https://tecnoblog.net/achados/historico-smart-tv-lg-qned-com-mini-led-85-atinge-47-off/",
+      "data": "2026-12-30T20:02:39+00:00",
+      "resumo": "Televisão LG QNED70 de 85 polegadas com iluminação MiniLED e inteligência artificial atinge o menor preço histórico em promoção no Mercado Livre Histórico: Smart TV LG QNED com Mini LED 85” atinge 47% OFF",
+      "nota": 3.47
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Ar-condicionado LG Dual Inverter de 9.000 BTUs tem 36% OFF no Magalu",
+      "link": "https://tecnoblog.net/achados/ar-condicionado-lg-dual-inverter-de-9-000-btus-tem-36-off-no-magalu/",
+      "data": "2026-12-30T12:45:57+00:00",
+      "resumo": "Ar-condicionado Split LG Dual Inverter AI Voice possui seis níveis de ventilação, resfria ambientes de até 15 m² e pode alcançar até 70% de eficiência energética Ar-condicionado LG Dual Inverter de 9.000 BTUs tem 36% OFF no Magalu",
+      "nota": 3.16
+    },
+    {
+      "fonte": "Tecnoblog",
+      "titulo": "Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+      "link": "https://tecnoblog.net/noticias/chefe-da-meta-chama-humanos-de-retardados-e-diz-que-ia-nos-suplantara-depois-pede-desculpas/",
+      "data": "2026-12-30T16:21:06+00:00",
+      "resumo": "Alexandr Wang afirmou, em evento privado, que a inteligência artificial será mais competente que os humanos nos negócios. Chefe da Meta chama humanos de “retardados” e diz que IA nos suplantará; depois, pede desculpas",
+      "nota": 2.31
+    }
+  ]
+}
