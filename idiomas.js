@@ -1,4 +1,5 @@
 // Em studio.youtube.com/video/ID/translations. Antes: sessionStorage.ljD2=JSON.stringify({ID:{"Inglês":[titulo,descricao],...}}). Progresso em window.ljLog ("FIM" = acabou), uns 5 s por idioma.
+// Espere a lista de idiomas aparecer na tela (até 20 s) antes de rodar. Se vier "sem item", recarregue a página e rode de novo.
 window.ljLog=[];(async()=>{const W=ms=>new Promise(r=>setTimeout(r,ms));const id=location.pathname.split('/')[2];const D=JSON.parse(sessionStorage.ljD2)[id];
 const until=async(f,n=40)=>{for(let i=0;i<n;i++){const x=f();if(x)return x;await W(250)}return null};
 const rows=()=>[...document.querySelectorAll('ytgn-video-translation-row')];const vis=e=>e.offsetParent;
